@@ -1,0 +1,17 @@
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Infrastructure.deps.json
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Infrastructure.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Infrastructure.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Application.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Domain.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Application.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\bin\Debug\net8.0\Xyris.Problem2.Domain.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.csproj.AssemblyReference.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.AssemblyInfoInputs.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.AssemblyInfo.cs
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.csproj.CoreCompileInputs.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Pr.C285398A.Up2Date
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\refint\Xyris.Problem2.Infrastructure.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\Xyris.Problem2.Infrastructure.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Infrastructure\obj\Debug\net8.0\ref\Xyris.Problem2.Infrastructure.dll

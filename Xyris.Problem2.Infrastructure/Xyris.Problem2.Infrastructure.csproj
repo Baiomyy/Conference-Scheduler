@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Xyris.Problem2.Application\Xyris.Problem2.Application.csproj" />
+    <ProjectReference Include="..\Xyris.Problem2.Domain\Xyris.Problem2.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

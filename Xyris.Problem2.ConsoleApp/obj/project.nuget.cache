@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "N/OVC/vz21A=",
+  "success": true,
+  "projectFilePath": "D:\\C#-projects\\Xyris-Problem2\\Xyris.Problem2.ConsoleApp\\Xyris.Problem2.ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dell\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.7\\microsoft.extensions.dependencyinjection.9.0.7.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.7\\microsoft.extensions.dependencyinjection.abstractions.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

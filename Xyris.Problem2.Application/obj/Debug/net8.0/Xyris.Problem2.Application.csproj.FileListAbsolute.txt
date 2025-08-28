@@ -1,0 +1,15 @@
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\bin\Debug\net8.0\Xyris.Problem2.Application.deps.json
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\bin\Debug\net8.0\Xyris.Problem2.Application.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\bin\Debug\net8.0\Xyris.Problem2.Application.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\bin\Debug\net8.0\Xyris.Problem2.Domain.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\bin\Debug\net8.0\Xyris.Problem2.Domain.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.csproj.AssemblyReference.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.AssemblyInfoInputs.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.AssemblyInfo.cs
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.csproj.CoreCompileInputs.cache
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Pr.A96E3127.Up2Date
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\refint\Xyris.Problem2.Application.dll
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\Xyris.Problem2.Application.pdb
+D:\C#-projects\Xyris-Problem2\Xyris.Problem2.Application\obj\Debug\net8.0\ref\Xyris.Problem2.Application.dll

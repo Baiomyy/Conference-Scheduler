@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Xyris.Problem2.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Xyris.Problem2.Application": "1.0.0",
+          "Xyris.Problem2.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Xyris.Problem2.Infrastructure.dll": {}
+        }
+      },
+      "Xyris.Problem2.Application/1.0.0": {
+        "dependencies": {
+          "Xyris.Problem2.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Xyris.Problem2.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Xyris.Problem2.Domain/1.0.0": {
+        "runtime": {
+          "Xyris.Problem2.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Xyris.Problem2.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Xyris.Problem2.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Xyris.Problem2.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
